@@ -1,6 +1,6 @@
 # TMEM87A expression in colorectal cancer
 
-Analysis code and derived data for *Epithelial RNA detection and tissue protein abundance of TMEM87A in colorectal cancer*, by Yin Chen, Jinglin Wang, Yashi Peng, Fei Li, Zaili Yang and Qian Yang.
+Analysis code and derived data for *Epithelial RNA detection and tissue protein abundance of TMEM87A in colorectal cancer*, by Zaili Yang, Jinglin Wang, Yashi Peng, Fei Li, Yin Chen and Qian Yang.
 
 Release **v1.0.0** corresponds to the first submission materials. Cite the [version-specific Zenodo record](https://doi.org/10.5281/zenodo.24535179). The companion GitHub tag is [v1.0.0](https://github.com/wangjinglin0905-gif/tmem87a-crc-expression/tree/v1.0.0).
 
