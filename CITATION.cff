@@ -10,8 +10,8 @@ license:
   - MIT
   - CC-BY-4.0
 authors:
-  - family-names: Chen
-    given-names: Yin
+  - family-names: Yang
+    given-names: Zaili
     affiliation: "Department of Digestive Disease, Guizhou Provincial People's Hospital, Guiyang, Guizhou, China"
   - family-names: Wang
     given-names: Jinglin
@@ -22,8 +22,8 @@ authors:
   - family-names: Li
     given-names: Fei
     affiliation: "Department of Digestive Disease, Guizhou Provincial People's Hospital, Guiyang, Guizhou, China"
-  - family-names: Yang
-    given-names: Zaili
+  - family-names: Chen
+    given-names: Yin
     affiliation: "Department of Digestive Disease, Guizhou Provincial People's Hospital, Guiyang, Guizhou, China"
   - family-names: Yang
     given-names: Qian
